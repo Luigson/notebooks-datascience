@@ -21,6 +21,8 @@ Notebooks de estudo da disciplina **IMD1151 – Ciência de Dados** (UFRN), com 
 aulas/
 ├── data/                      # CSVs usados nas aulas 
 ├── notebooks/
+├──── Unidade 2
+├──── Unidade 3
 ├── requirementes.txt
 ```
 
